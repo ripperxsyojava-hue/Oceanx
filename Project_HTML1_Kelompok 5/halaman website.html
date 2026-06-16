@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>OceanX</title>
+  <link rel="stylesheet" href="halaman website.css">
+  
+</head>
+<body>
+  <script>
+  function loadPage(page) {
+  fetch(page)
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("section").innerHTML = data;
+    })
+    .catch(error => {
+      document.getElementById("section").innerHTML = "<p>Gagal memuat halaman.</p>";
+    });
+}
+window.onload =function(){
+  loadPage("halaman/menu.html")
+}
+</script>
+  <div class="gambarmenu">
+  <header>
+    <img src="foto/oceanxhd.jpg" style="width:100%; height:100%;">
+  </header>
+</div>
+  <nav id="navbar">
+    <ul>
+      <li><a href="#" onclick="loadPage('halaman/menu.html')">Menu</a></li>
+      <li><a href="#" onclick="loadPage('halaman/profil.html')">Data diri</a></li>
+      <li><a href="#" onclick="loadPage('halaman/gallery.html')">Gallery Foto</a></li>
+      <li><a href="#" onclick="loadPage('halaman/mitrakerja.html')">Mitra kerja</a></li>
+      <li><a href="#" onclick="loadPage('halaman/goresancerita.html')">Goresan cerita</a></li>
+      <li><a href="#" onclick="loadPage('halaman/video.html')">Video</a></li>
+      <li><a href="#" onclick="loadPage('halaman/kontak.html')">Kontak</a></li>
+    </ul>
+    </nav>
+    <nav>
+      <marquee behavior="left" direction="left" >Selamat Datang Di Website Kami</marquee>
+    </nav>
+    <main>
+      <aside id="aside1">
+       <h2 id="berita">Berita Terkini</h2>
+       <a href="https://inet.detik.com/science/d-8017243/ada-laut-purba-isinya-penuh-cumi-cumi">Terdapat Laut Purba yang Isinya Penuh Cumi-cumi!</a><br>
+       <a href="https://www.cnnindonesia.com/teknologi/20250516132831-201-1229887/foto-kemunculan-noda-hitam-di-laut-rio-de-janeiro">Kemunculan Noda Hitam Di Laut Rio De Janeiro</a><br>
+       <a href="https://www.detik.com/bali/nusra/d-8066281/momen-puluhan-penyelam-ntb-kibarkan-merah-putih-di-bawah-laut">Momen Puluhan Penyelam NTB Kibarkan Merah Putih di Bawah Laut</a><br>
+       <img src="foto/hiu.jpg" alt=""><br>
+       <a href="https://www.kompas.com/sains/read/2025/08/31/110332023/gigi-hiu-terancam-rapuh-akibat-lautan-makin-asam" id="gigihiu">Gigi Hiu Terancam Rapuh Akibat Lautan Makin Asam</a>
+       </a>
+      </aside>
+      
+      <section id="section">
+      <article id="article">
+
+      </article>
+
+    </section>
+    <aside id="aside2">
+      <form action="https://www.google.com/search" method="get" target="_blank">
+    <input type="search" name="q" placeholder="search"></form>
+    <ul>
+      <b><li id="sec">Section Links</li><hr></b>
+      <a href="https://www.metrotvnews.com/"><li>Metro TV</li></a><hr>
+      <a href="https://www.beritasatu.com/"><li>Berita Satu</li></a><hr>
+      <a href="https://www.indosiar.com/"><li>Indosiar</li></a><hr>
+      <a href="https://www.rcti.tv/"><li>RCTI</li></a><hr>
+      <a href="https://www.an.tv/"><li>Antv</li></a><hr>
+      <a href="https://daaitv.co.id/DAAI-WP/"><li>DAAI TV</li></a><hr><br>
+      <b><li id="sec">Related Link Category</li><hr></b>
+      <li>Berita</li>
+      <li>Video Penjelasan</li>
+      <li>Ilmu Pengetahuan</li>
+      <li>Sejarah OceanX Foundation</li>
+      <li>Tentang OceanX Foundation</li>
+      </ul>
+    </aside>
+    </main>    
+
+  <footer>
+  Made By Kelompok 5
+  </footer>
+</body>
+</html>
+
+

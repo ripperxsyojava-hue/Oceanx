@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Profil Aquatik</title>
+</head>
+<body>
+    <style>
+.profil{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #a2d4f4, #004f6e);
+    color: #fff;
+    margin-bottom: 50px;
+    
+}
+
+.profil header {
+    text-align: center;
+    padding: 40px 0px;
+    background-color: rgba(0, 79, 110, 0.8);
+    width: 100%;
+    
+}
+.profil header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.profil header p {
+    margin-top: 10px;
+    font-size: 1.2em;
+}
+
+.profile-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+    background-color: rgba(0, 79, 110, 0.8);
+    
+}
+
+
+.profile-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    width: 150px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s;
+    margin-top: 10px;
+    
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+}
+
+.profile-card img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #00c2ff;
+    margin-bottom: 15px;
+}
+
+.profile-card h2 {
+    margin: 10px 0 5px;
+    font-size: 1.3em;
+    color: #00eaff;
+}
+
+.profile-card p {
+    font-size: 0.95em;
+    color: #e0f7ff;
+}
+#article .profil {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #a2d4f4, #004f6e);
+    color: white;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    </style>
+    <div class="profil">
+        <header>
+        <h1>Profil Kami!</h1>
+        <center><p>Temui anggota kami yang hebat</p></center>
+    </header>
+    <div class="profile-container">
+        <div class="profile-card">
+            <img src="foto/hafidz.jpg" alt="Foto Anggota 1">
+            <h2>Ketua : Hafidz</h2>
+            <p>Mengerjakan bagian foto dan vidio</p>
+        </div>
+        <div class="profile-card">
+            <img src="foto/arvind.jpg" alt="Foto Anggota 2">
+            <h2>Arvind</h2>
+            <p>Mengerjakan bagian profil dan gallery</p>
+        </div>
+        <div class="profile-card">
+            <img src="foto/Kenji.jpg" alt="Foto Anggota 3">
+            <h2>Kenji</h2>
+            <p>Mengerjakan bagian Menu dan goresan cerita</p>
+        </div>
+        <div class="profile-card">
+            <img src="foto/nixon.jpg" alt="Foto Anggota 4">
+            <h2>Nixon</h2>
+            <p>Mengerjakan bagian kontak dan mitra kerja</p>
+        </div>
+    </div>  
+</body>
+</html>

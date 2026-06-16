@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery</title>
+  <style>
+    .inigallery {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .inigallery header {
+      padding: 50px 20px;
+      background-color: rgba(0, 119, 182, 0.8);
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .inigallery header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 40px 40px 40px;
+      gap: 10px;
+      
+    }
+
+    .inigallery .card {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .inigallery .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(70%);
+      transition: transform 0.5s ease;
+    }
+    
+    .inigallery .card:hover img {
+      transform: scale(1.05);
+    }
+
+    .card .description {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 15px 20px;
+      border-radius: 10px;
+      font-size: 1.1em;
+      width: 80%;
+    }
+  </style>
+</head>
+<body>
+  <div class="inigallery">
+    <h1>Gallery</h1>
+   <audio autoplay loop >
+  <source src="audio/thunder-156423.mp3" type="audio/mp3">
+  <source src="audio/namafile.ogg" type="audio/ogg">
+</audio>
+  </header>
+
+  <section class="gallery">
+    <div class="card">
+      <img src="foto/gallery_mariana.PNG.bmp" alt="Mariana">
+      <div class="description">Mariana Trench's</div>
+    </div>
+    <div class="card">
+      <img src="foto/galley_bermuda.PNG.bmp" alt="Bermuda">
+      <div class="description">Bermuda Triangle</div>
+    </div>
+    <div class="card">
+      <img src="foto/gallery_Atlantis.PNG" alt="Atlantis">
+      <div class="description">Lost City Of Atlantis </div>
+    </div>
+  </section>
+</body>
+</html>
